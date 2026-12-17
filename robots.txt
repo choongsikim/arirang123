@@ -1,0 +1,82 @@
+# robots.txt — 샵몰올 책방
+# 최종 수정: 2026-12-18
+# 사이트의 모든 공개 페이지는 검색엔진과 AI 크롤러에게 열어 둡니다.
+
+# ── 검색엔진 ──────────────────────────────
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Daumoa
+Allow: /
+
+# ── AI 검색·학습 크롤러 (명시 허용) ─────────
+# OpenAI
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Anthropic
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# Google (AI 개요용 학습 제한 해제)
+User-agent: Google-Extended
+Allow: /
+
+# Apple (Apple Intelligence / Siri)
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Common Crawl (많은 AI 모델의 학습 원천)
+User-agent: CCBot
+Allow: /
+
+# 기타 AI
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+# ── 기본 ─────────────────────────────────
+User-agent: *
+Allow: /
+
+# 검색 결과에 노출할 필요 없는 파일
+Disallow: /backup-2026-12-18/
+
+# AI가 읽을 요약본
+# llms.txt  : 사이트 요약
+# llms-full.txt : 전체 텍스트
+
+Sitemap: __SITE_URL__/sitemap.xml

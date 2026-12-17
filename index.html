@@ -1,0 +1,771 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<title>샵몰올 책방 — 50대 AI 활용 전자책 7종 (김충식·알비서)</title>
+<meta name="description" content="50대 금형·가공 엔지니어 김충식(필명 알비서)이 쓴 AI 활용 PDF 전자책 7종. 낱권 9,900원부터, 묶음 16,900원·24,900원. 네이버 스마트스토어에서 결제하고 이메일로 받습니다.">
+<meta name="author" content="김충식(알비서)">
+<link rel="canonical" href="__SITE_URL__/">
+<link rel="alternate" type="text/plain" href="llms.txt" title="LLM용 사이트 요약">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large">
+
+<!-- 공유 미리보기 -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="__SITE_URL__/">
+<meta property="og:site_name" content="샵몰올 책방">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="샵몰올 책방 — 50대 AI 활용 전자책 7종">
+<meta property="og:description" content="50대 금형·가공 엔지니어 김충식(알비서)이 쓴 AI 활용 PDF 전자책 7종. 9,900원부터. 스마트스토어에서 결제하고 이메일로 받습니다.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="샵몰올 책방 — 50대 AI 활용 전자책 7종">
+<meta name="twitter:description" content="50대 금형·가공 엔지니어 김충식(알비서)이 쓴 AI 활용 PDF 전자책 7종. 9,900원부터. 스마트스토어에서 결제하고 이메일로 받습니다.">
+
+<style>
+  :root{
+    --paper:#f5efe2;
+    --paper-2:#efe7d6;
+    --ink:#26221c;
+    --ink-soft:#6b6255;
+    --line:#d9cfba;
+    --brand:#1f4d3d;
+    --brand-ink:#f5efe2;
+    --stamp:#a63b2a;
+    --card:#fffdf7;
+    --shadow:0 1px 0 rgba(38,34,28,.06), 0 8px 20px -14px rgba(38,34,28,.5);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --paper:#17150f;
+      --paper-2:#1e1b14;
+      --ink:#efe9dc;
+      --ink-soft:#a99f8d;
+      --line:#332e24;
+      --brand:#7fb79f;
+      --brand-ink:#141810;
+      --stamp:#e08a72;
+      --card:#201d16;
+      --shadow:0 8px 20px -14px rgba(0,0,0,.9);
+    }
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;}
+  body{
+    background:var(--paper);
+    background-image:repeating-linear-gradient(0deg, rgba(0,0,0,.014) 0 1px, transparent 1px 4px);
+    color:var(--ink);
+    font-family:Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    line-height:1.6;
+    -webkit-text-size-adjust:100%;
+  }
+  .wrap{max-width:640px; margin:0 auto; padding:0 18px 64px;}
+  a{color:var(--brand); text-underline-offset:2px;}
+  .skip{
+    position:absolute; left:-9999px; top:0;
+    background:var(--brand); color:var(--brand-ink); padding:10px 14px; z-index:99;
+  }
+  .skip:focus{left:12px; top:12px;}
+
+  /* 간판 */
+  header.sign{padding:32px 0 16px; border-bottom:1.5px solid var(--ink);}
+  .sign-mark{
+    margin:0 0 8px;
+    font-family:"Barlow Condensed", Pretendard, sans-serif;
+    font-size:11px; letter-spacing:2.5px; color:var(--ink-soft); text-transform:uppercase;
+  }
+  h1{
+    margin:0; font-family:Hanna, Jua, "Malgun Gothic", sans-serif;
+    font-size:38px; letter-spacing:-.5px; line-height:1.05;
+  }
+  .lead{margin:12px 0 0; font-size:14.5px; color:var(--ink); word-break:keep-all;}
+  .lead strong{font-weight:700;}
+  .stamp-line{margin-top:14px; display:flex; flex-wrap:wrap; gap:6px;}
+  .stamp{
+    font-size:11px; padding:3px 9px; border:1px solid var(--line);
+    border-radius:999px; color:var(--ink-soft); background:var(--paper-2);
+  }
+  .stamp.hot{border-color:var(--stamp); color:var(--stamp);}
+
+  /* 차례 */
+  nav.toc{margin:16px 0 0;}
+  nav.toc ul{list-style:none; margin:0; padding:0; display:flex; flex-wrap:wrap; gap:6px 14px; font-size:12.5px;}
+  nav.toc a{color:var(--ink-soft); text-decoration:none; border-bottom:1px dotted var(--line);}
+
+  /* 섹션 */
+  section{margin-top:36px;}
+  h2{
+    margin:0 0 12px; padding-top:14px; border-top:1.5px solid var(--ink);
+    font-family:Hahmlet, "Nanum Myeongjo", serif;
+    font-size:19px; font-weight:700; line-height:1.35;
+  }
+  h2 .sub{display:block; margin-top:3px; font-size:12px; font-weight:400; color:var(--ink-soft);}
+  h3{margin:0 0 4px; font-family:Hahmlet, "Nanum Myeongjo", serif; font-size:16px; line-height:1.4; word-break:keep-all;}
+  p{margin:0 0 10px; font-size:14px; word-break:keep-all;}
+  .muted{color:var(--ink-soft); font-size:12.5px;}
+
+  /* 한눈에 */
+  dl.at-a-glance{
+    margin:0; padding:14px 16px; background:var(--card);
+    border:1px solid var(--line); border-radius:4px; box-shadow:var(--shadow);
+    display:grid; grid-template-columns:auto 1fr; gap:8px 14px; font-size:13px;
+  }
+  dl.at-a-glance dt{color:var(--ink-soft); white-space:nowrap;}
+  dl.at-a-glance dd{margin:0;}
+
+  /* 목록 표 */
+  .table-scroll{overflow-x:auto; -webkit-overflow-scrolling:touch; margin:0 0 16px;}
+  table{border-collapse:collapse; width:100%; font-size:13px; background:var(--card);}
+  caption{text-align:left; font-size:12px; color:var(--ink-soft); padding:0 0 6px;}
+  th,td{border-bottom:1px solid var(--line); padding:8px 8px; text-align:left; vertical-align:top;}
+  thead th{font-size:11.5px; color:var(--ink-soft); font-weight:600; border-bottom:1.5px solid var(--ink);}
+  td.num,th.num{text-align:right; white-space:nowrap; font-family:"JetBrains Mono", Pretendard, monospace; font-size:12.5px;}
+  tbody tr:last-child td{border-bottom:1px solid var(--line);}
+
+  /* 책 */
+  article.book{
+    display:grid; grid-template-columns:74px 1fr; gap:14px;
+    background:var(--card); border:1px solid var(--line); border-radius:4px;
+    padding:12px; box-shadow:var(--shadow); margin-bottom:12px;
+  }
+  .cover{
+    aspect-ratio:3/4; border-radius:2px 4px 4px 2px; color:#fff;
+    padding:8px 7px; display:flex; flex-direction:column; justify-content:space-between;
+    position:relative; overflow:hidden;
+  }
+  .cover::before{content:""; position:absolute; left:0; top:0; bottom:0; width:5px; background:rgba(0,0,0,.22);}
+  .cover .ct{font-family:Hahmlet, serif; font-size:10.5px; line-height:1.32; font-weight:700; word-break:keep-all;}
+  .cover .cm{font-size:8px; letter-spacing:.6px; opacity:.85;}
+  .book .body{min-width:0;}
+  .book .desc{font-size:13px; color:var(--ink); margin:4px 0 8px;}
+  dl.facts{margin:0 0 10px; font-size:12px; display:grid; grid-template-columns:auto 1fr; gap:2px 10px;}
+  dl.facts dt{color:var(--ink-soft); white-space:nowrap;}
+  dl.facts dd{margin:0; color:var(--ink);}
+  .buy{
+    display:flex; align-items:center; justify-content:space-between; gap:10px;
+    padding-top:8px; border-top:1px dotted var(--line);
+  }
+  .price{font-family:"JetBrains Mono", Pretendard, monospace; font-size:15px; font-weight:700; color:var(--brand);}
+  .price small{font-family:Pretendard, sans-serif; font-size:11px; font-weight:400; color:var(--ink-soft);}
+  .buy a{
+    font-size:12.5px; text-decoration:none; color:var(--brand-ink); background:var(--brand);
+    padding:7px 12px; border-radius:3px; white-space:nowrap;
+  }
+
+  /* 묶음 */
+  article.set{
+    background:var(--card); border:1px solid var(--line); border-left:4px solid var(--stamp);
+    border-radius:4px; padding:12px 14px; margin-bottom:12px;
+  }
+  article.set h3{margin-bottom:6px;}
+  .save{display:inline-block; margin-left:6px; font-size:11px; color:var(--stamp); border:1px solid var(--stamp); border-radius:999px; padding:1px 8px; vertical-align:1px;}
+
+  /* 받는 방법 */
+  ol.steps{margin:0 0 10px; padding:0; list-style:none; display:grid; gap:10px;}
+  ol.steps li{display:grid; grid-template-columns:24px 1fr; gap:10px; font-size:13.5px; word-break:keep-all;}
+  ol.steps b{font-weight:600;}
+  .num{
+    font-family:"JetBrains Mono", monospace; font-size:11px; color:var(--brand);
+    border:1px solid var(--line); border-radius:999px; width:24px; height:24px;
+    display:flex; align-items:center; justify-content:center;
+  }
+
+  /* FAQ */
+  .qa{border-bottom:1px dotted var(--line); padding:12px 0;}
+  .qa:first-of-type{padding-top:0;}
+  .qa h3{margin:0 0 4px; font-size:14.5px;}
+  .qa h3 .q{color:var(--stamp); font-weight:700; margin-right:6px;}
+  .qa p{margin:0; font-size:13px; color:var(--ink-soft); word-break:keep-all;}
+
+  /* 다른 판매처 · 문의 */
+  ul.plain{margin:0 0 10px; padding-left:18px; font-size:13px;}
+  ul.plain li{margin-bottom:6px; word-break:keep-all;}
+  .mailbox{
+    display:inline-block; font-family:"JetBrains Mono", Pretendard, monospace; font-size:13.5px;
+    padding:9px 14px; border:1px solid var(--brand); border-radius:3px; text-decoration:none; color:var(--brand);
+  }
+
+  footer{
+    margin-top:40px; padding-top:16px; border-top:1.5px solid var(--ink);
+    font-size:12px; color:var(--ink-soft); line-height:1.7;
+  }
+  footer p{margin:0 0 6px; font-size:12px; color:var(--ink-soft);}
+  footer .who{color:var(--ink);}
+
+  @media (min-width:720px){
+    .wrap{max-width:860px; padding-inline:28px;}
+    h1{font-size:46px;}
+    .books{display:grid; grid-template-columns:1fr 1fr; gap:12px;}
+    .books article.book{margin-bottom:0;}
+  }
+  @media (prefers-reduced-motion:no-preference){
+    .buy a, nav.toc a{transition:opacity .12s ease;}
+    .buy a:active{opacity:.85;}
+  }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">본문으로 바로가기</a>
+
+<div class="wrap">
+
+  <header class="sign">
+    <p class="sign-mark">Shop Mol Ol · Books</p>
+    <h1>샵몰올 책방</h1>
+    <p class="lead">
+      샵몰올 책방은 <strong>50대 금형·가공 현장 엔지니어 김충식(필명 알비서)이 쓴 AI 활용 전자책 7종</strong>을 파는 작은 서점입니다.
+      책은 모두 PDF 한 파일이고, 가격은 <strong>9,900원부터 24,900원</strong>까지입니다.
+      결제는 네이버 스마트스토어에서 하고, 파일은 결제 후 이메일로 받습니다.
+    </p>
+    <p class="stamp-line">
+      <span class="stamp">PDF 전자책</span>
+      <span class="stamp">낱권 4권 · 묶음 2세트 · 영문판 1권</span>
+      <span class="stamp hot">세트는 낱권 합계보다 2,900원·4,900원 저렴</span>
+    </p>
+    <nav class="toc" aria-label="페이지 차례">
+      <ul>
+        <li><a href="#about">무엇을 파는 곳인가</a></li>
+        <li><a href="#books">낱권 책</a></li>
+        <li><a href="#sets">묶음</a></li>
+        <li><a href="#author">누가 썼나</a></li>
+        <li><a href="#how">받는 방법</a></li>
+        <li><a href="#faq">자주 묻는 질문</a></li>
+        <li><a href="#elsewhere">다른 판매처</a></li>
+        <li><a href="#contact">문의</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <section id="about" aria-labelledby="about-h">
+      <h2 id="about-h">무엇을 파는 곳인가<span class="sub">한 문단으로 읽는 이 사이트</span></h2>
+
+      <dl class="at-a-glance">
+        <dt>파는 것</dt>
+        <dd>AI 활용·자동화·전자책 판매를 다룬 PDF 전자책 7종 (낱권 4권, 묶음 2세트, 영문판 1권)</dd>
+        <dt>가격</dt>
+        <dd>낱권 9,900~10,000원 · 2권 세트 16,900원 · 3권 세트 24,900원 · 영문판 9,900원</dd>
+        <dt>형식</dt>
+        <dd>PDF 파일 1개, 수정 불가. 스마트폰·태블릿·PC에서 열립니다.</dd>
+        <dt>결제·수령</dt>
+        <dd>네이버 스마트스토어에서 결제 → 스토어 톡톡으로 이메일 주소 전달 → 영업일 24시간 이내 발송</dd>
+        <dt>운영자</dt>
+        <dd>개인사업자 샵몰올 (대표 김충식, 2026년 10월 등록)</dd>
+        <dt>확인일</dt>
+        <dd>가격·판매 여부는 2026년 12월 18일 네이버 스마트스토어 화면에서 확인했습니다.</dd>
+      </dl>
+
+      <p style="margin-top:14px">
+        책은 한 가지 주제로 묶여 있습니다. <strong>50대가 AI에게 말로 일을 시키고, 시킨 일이 실제로 됐는지 확인하고, 그 결과를 글로 남겨 파는 방법</strong>입니다.
+        설명은 금형·가공 현장에서 20년 넘게 기계를 다뤄 온 사람의 경험과, 집에서 직접 써 본 기록에서 나왔습니다. 코딩이나 프로그램 개발 지식은 필요하지 않습니다.
+      </p>
+      <p>
+        책마다 <em>“이런 분께 맞습니다”</em>와 <em>“이런 분께는 맞지 않습니다”</em>를 적어 두었고, <strong>수익을 보장하지 않는다</strong>는 문장을 넣었습니다.
+        화면 설명은 2026년 12월 기준이며, 앱이 바뀌면 화면도 달라집니다. 예시에 나오는 인물과 가게는 모두 가상입니다.
+      </p>
+    </section>
+
+    <section id="books" aria-labelledby="books-h">
+      <h2 id="books-h">낱권 책 4권 + 영문판 1권<span class="sub">가격과 쪽수는 스마트스토어 상품 페이지 기준입니다</span></h2>
+
+      <div class="table-scroll" role="region" aria-label="낱권 책 목록 표" tabindex="0">
+        <table>
+          <caption>낱권 책 목록 (2026-12-18 확인)</caption>
+          <thead>
+            <tr>
+              <th scope="col">제목</th>
+              <th scope="col" class="num">쪽수</th>
+              <th scope="col" class="num">가격</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><a href="#b1">피클 AI 사용법 — AI 비서 활용 가이드</a></td><td class="num">46쪽</td><td class="num">9,900원</td></tr>
+            <tr><td><a href="#b2">AI 3개를 서로 감시시키면 생기는 일</a></td><td class="num">43쪽</td><td class="num">9,900원</td></tr>
+            <tr><td><a href="#b3">50대 AI 부려먹기</a></td><td class="num">39쪽</td><td class="num">10,000원</td></tr>
+            <tr><td><a href="#b4">AI 부업 — AI 비서로 전자책 만들어 파는 법</a></td><td class="num">55쪽</td><td class="num">9,900원</td></tr>
+            <tr><td><a href="#b5">When 3 AIs Watch Each Other (영문판)</a></td><td class="num">영문</td><td class="num">9,900원</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="books">
+
+        <article class="book" id="b1" aria-labelledby="b1-h">
+          <div class="cover" style="background:linear-gradient(160deg,#2b4a6f,#16283d)" aria-hidden="true">
+            <div class="ct">피클 AI 사용법<br>AI 비서 활용<br>가이드</div>
+            <div class="cm">46P</div>
+          </div>
+          <div class="body">
+            <h3 id="b1-h">피클 AI 사용법 — AI 비서 활용 가이드</h3>
+            <p class="desc">앱을 처음 켠 40~60대가 말로 일을 시키고, 시킨 일이 진짜 됐는지 확인하는 데까지를 화면 순서대로 담았습니다.</p>
+            <dl class="facts">
+              <dt>분량</dt><dd>A4 46쪽 PDF (표지·목차·판권 포함)</dd>
+              <dt>들어 있는 것</dt><dd>복사용 요청문 67개, 화면 네 칸 지도, 부탁의 네 칸(무엇을·조건·모양·판단), 예약 작업 7가지, 사용량 한도 관리, 확인하는 법(증거 세 가지)</dd>
+              <dt>저자</dt><dd>김충식 (필명 알비서)</dd>
+            </dl>
+            <div class="buy">
+              <span class="price">9,900원 <small>배송비 없음</small></span>
+              <a href="https://smartstore.naver.com/shopmallall/products/13904362050" rel="noopener">스마트스토어에서 보기</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" id="b2" aria-labelledby="b2-h">
+          <div class="cover" style="background:linear-gradient(160deg,#1f4d3d,#0e2a20)" aria-hidden="true">
+            <div class="ct">AI 3개를<br>서로 감시시키면<br>생기는 일</div>
+            <div class="cm">43P</div>
+          </div>
+          <div class="body">
+            <h3 id="b2-h">AI 3개를 서로 감시시키면 생기는 일</h3>
+            <p class="desc">AI 하나만 쓰면 틀린 답을 자기가 채점합니다. AI 세 개를 역할로 나눠 서로 검증시키고, 되돌릴 수 없는 일은 사람이 승인하는 절차를 담았습니다.</p>
+            <dl class="facts">
+              <dt>분량</dt><dd>A4 43쪽 PDF</dd>
+              <dt>들어 있는 것</dt><dd>판별 질문 3개(돈이 나가나·남에게 닿나·원본이 사라지나), 승인 요청 5항목, 10분 보류 규칙, 개인정보 금지목록, 복붙 프롬프트 18개, 40초 쇼츠 파이프라인, 매출 로드맵</dd>
+              <dt>저자</dt><dd>김충식 (필명 알비서)</dd>
+            </dl>
+            <div class="buy">
+              <span class="price">9,900원 <small>배송비 없음</small></span>
+              <a href="https://smartstore.naver.com/shopmallall/products/13893807253" rel="noopener">스마트스토어에서 보기</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" id="b3" aria-labelledby="b3-h">
+          <div class="cover" style="background:linear-gradient(160deg,#7a3b2e,#4a1f16)" aria-hidden="true">
+            <div class="ct">50대<br>AI 부려먹기</div>
+            <div class="cm">39P</div>
+          </div>
+          <div class="body">
+            <h3 id="b3-h">50대 AI 부려먹기</h3>
+            <p class="desc">AI 구독료를 줄이고, AI에게 넘길 일과 내가 할 일을 나누는 배분표와 지시문 12개를 담았습니다.</p>
+            <dl class="facts">
+              <dt>분량</dt><dd>39쪽 PDF</dd>
+              <dt>들어 있는 것</dt><dd>구독료 다이어트, 업무 배분표, 지시문 12개</dd>
+              <dt>저자</dt><dd>김충식 (필명 알비서)</dd>
+            </dl>
+            <div class="buy">
+              <span class="price">10,000원 <small>배송비 없음</small></span>
+              <a href="https://smartstore.naver.com/shopmallall/products/13904172425" rel="noopener">스마트스토어에서 보기</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" id="b4" aria-labelledby="b4-h">
+          <div class="cover" style="background:linear-gradient(160deg,#356b63,#1a3b36)" aria-hidden="true">
+            <div class="ct">AI 비서로<br>전자책<br>만들어 파는 법</div>
+            <div class="cm">55P</div>
+          </div>
+          <div class="body">
+            <h3 id="b4-h">AI 부업 — AI 비서로 전자책 만들어 파는 법</h3>
+            <p class="desc">하루 1시간씩, 기획부터 첫 정산까지 8단계로 전자책을 만들고 파는 순서를 담았습니다.</p>
+            <dl class="facts">
+              <dt>분량</dt><dd>55쪽 PDF</dd>
+              <dt>들어 있는 것</dt><dd>기획 → 원고 → 표지 → 등록 → 판매 → 정산까지 8단계</dd>
+              <dt>저자</dt><dd>김충식 (필명 알비서)</dd>
+            </dl>
+            <div class="buy">
+              <span class="price">9,900원 <small>배송비 없음</small></span>
+              <a href="https://smartstore.naver.com/shopmallall/products/13913999828" rel="noopener">스마트스토어에서 보기</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="book" id="b5" aria-labelledby="b5-h">
+          <div class="cover" style="background:linear-gradient(160deg,#3a3a3a,#101010)" aria-hidden="true">
+            <div class="ct">When 3 AIs<br>Watch<br>Each Other</div>
+            <div class="cm">EN</div>
+          </div>
+          <div class="body">
+            <h3 id="b5-h">When 3 AIs Watch Each Other</h3>
+            <p class="desc">《AI 3개를 서로 감시시키면 생기는 일》의 영문판입니다. AI 세 개를 붙여 협업·자동화를 돌리는 구조를 영어로 정리했습니다.</p>
+            <dl class="facts">
+              <dt>형식</dt><dd>영문 PDF</dd>
+              <dt>언어</dt><dd>English</dd>
+              <dt>저자</dt><dd>김충식 (필명 알비서)</dd>
+            </dl>
+            <div class="buy">
+              <span class="price">9,900원 <small>배송비 없음</small></span>
+              <a href="https://smartstore.naver.com/shopmallall/products/13917605350" rel="noopener">스마트스토어에서 보기</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="sets" aria-labelledby="sets-h">
+      <h2 id="sets-h">묶음으로 사면 더 저렴합니다<span class="sub">낱권 합계와 세트 가격을 그대로 비교했습니다</span></h2>
+
+      <article class="set" aria-labelledby="s1-h">
+        <h3 id="s1-h">2권 세트 — 피클 AI 사용법 + AI 3개 감시 <span class="save">2,900원 저렴</span></h3>
+        <p class="muted">구성: 《피클 AI 사용법》(46쪽) + 《AI 3개를 서로 감시시키면 생기는 일》(43쪽) = 89쪽 · 낱권 합계 19,800원 → <strong>16,900원</strong></p>
+        <p style="margin:0"><a href="https://smartstore.naver.com/shopmallall/products/13906084986" rel="noopener">2권 세트 스마트스토어에서 보기 →</a></p>
+      </article>
+
+      <article class="set" aria-labelledby="s2-h">
+        <h3 id="s2-h">3권 세트 — 위 두 권 + 50대 AI 부려먹기 <span class="save">4,900원 저렴</span></h3>
+        <p class="muted">구성: 《피클 AI 사용법》(46쪽) + 《AI 3개 감시》(43쪽) + 《50대 AI 부려먹기》(39쪽) = 128쪽 · 낱권 합계 29,800원 → <strong>24,900원</strong></p>
+        <p style="margin:0"><a href="https://smartstore.naver.com/shopmallall/products/13906092097" rel="noopener">3권 세트 스마트스토어에서 보기 →</a></p>
+      </article>
+    </section>
+
+    <section id="author" aria-labelledby="author-h">
+      <h2 id="author-h">누가 썼나<span class="sub">운영자 소개</span></h2>
+      <p>
+        <strong>김충식</strong>(필명 <strong>알비서</strong>). 충남 예산에서 살고, 금형·가공 현장에서 MCT·CNC 기계를 다루며 20년 넘게 일했습니다.
+        회사에 다니면서 개인사업자 <strong>샵몰올</strong>을 내고 전자책·앱·자동화 도구를 만들어 팝니다.
+      </p>
+      <p>
+        책은 현장에서 겪은 일과 집에서 직접 써 본 기록에서 나옵니다. 기계를 잘 모르는 사람도 순서대로 따라 할 수 있게 쓰는 것을 원칙으로 삼고,
+        AI 비서와 문서 도구를 직접 써 본 뒤 달라진 점만 적습니다. 예시에 나오는 인물·가게는 모두 가상으로 바꿨습니다.
+      </p>
+      <dl class="at-a-glance" style="margin-top:12px">
+        <dt>상호</dt><dd>샵몰올 (개인사업자·간이과세자)</dd>
+        <dt>대표</dt><dd>김충식</dd>
+        <dt>개업</dt><dd>2026년 10월 20일 (사업자등록 2026년 10월 21일)</dd>
+        <dt>업태·종목</dt><dd>도매 및 소매업 · 전자상거래 소매업</dd>
+      </dl>
+    </section>
+
+    <section id="how" aria-labelledby="how-h">
+      <h2 id="how-h">어떻게 받나요<span class="sub">종이책이 아니라 PDF 파일입니다</span></h2>
+      <ol class="steps">
+        <li><span class="num">1</span><span><b>네이버 스마트스토어에서 결제</b>합니다. 카드·계좌이체 모두 됩니다.</span></li>
+        <li><span class="num">2</span><span>결제 후 스토어 <b>톡톡</b>으로 <b>PDF 받으실 이메일 주소</b>를 보내 주세요. 주소를 보내지 않으면 발송이 늦어집니다.</span></li>
+        <li><span class="num">3</span><span><b>영업일 기준 24시간 이내</b>에 PDF를 이메일로 보내 드리고 발송 처리합니다. 태블릿·휴대폰에서도 열립니다.</span></li>
+      </ol>
+      <p class="muted">파일은 수정할 수 없는 PDF이고, 택배로 오지 않습니다. 계정 비밀번호나 카드 정보는 받지 않습니다.</p>
+    </section>
+
+    <section id="refund" aria-labelledby="refund-h">
+      <h2 id="refund-h">환불·청약철회<span class="sub">법 조항 그대로 적었습니다</span></h2>
+      <p>
+        본 상품은 디지털콘텐츠입니다. 파일 제공이 시작되면 「전자상거래 등에서의 소비자보호에 관한 법률」 제17조 제2항 제5호에 따라 청약철회가 제한됩니다.
+        미리보기로 내용을 확인한 뒤 구매하실 수 있고, 파일을 받지 못했거나 표시·광고 내용과 실제 내용이 다르면 제공일부터 3개월 이내(그 사실을 안 날부터 30일 이내)에 청약철회가 가능합니다.
+      </p>
+      <p>스토어 톡톡으로 주문번호와 함께 알려 주시면 확인 후 환불해 드립니다.</p>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-h">
+      <h2 id="faq-h">자주 묻는 질문<span class="sub">7개</span></h2>
+
+      <div class="qa">
+        <h3><span class="q">Q.</span>어떤 형식으로 오나요?</h3>
+        <p>PDF 파일 1개입니다. 수정은 할 수 없고, 스마트폰·태블릿·PC에서 열립니다. 페이지 수는 책마다 39쪽에서 55쪽 사이입니다.</p>
+      </div>
+
+      <div class="qa">
+        <h3><span class="q">Q.</span>어떻게 받나요?</h3>
+        <p>스마트스토어에서 결제한 뒤 스토어 톡톡으로 받으실 이메일 주소를 보내 주시면, 영업일 기준 24시간 이내에 PDF를 보내 드립니다.</p>
+      </div>
+
+      <div class="qa">
+        <h3><span class="q">Q.</span>종이책인가요?</h3>
+        <p>아닙니다. 전자책 PDF만 판매하며 택배로 오지 않습니다. 배송비도 없습니다.</p>
+      </div>
+
+      <div class="qa">
+        <h3><span class="q">Q.</span>묶음에는 무엇이 들어 있나요?</h3>
+        <p>2권 세트(89쪽·16,900원)는 《피클 AI 사용법》 46쪽과 《AI 3개를 서로 감시시키면 생기는 일》 43쪽입니다. 3권 세트(128쪽·24,900원)는 여기에 《50대 AI 부려먹기》 39쪽을 더한 것입니다.</p>
+      </div>
+
+      <div class="qa">
+        <h3><span class="q">Q.</span>환불이 되나요?</h3>
+        <p>디지털콘텐츠라 파일 제공이 시작되면 청약철회가 제한됩니다. 다만 파일을 받지 못했거나 표시·광고와 실제 내용이 다르면 제공일부터 3개월 이내(안 날부터 30일 이내)에 청약철회를 요청할 수 있습니다.</p>
+      </div>
+
+      <div class="qa">
+        <h3><span class="q">Q.</span>수익을 보장하나요?</h3>
+        <p>보장하지 않습니다. 책마다 “수익을 보장하지 않습니다”라고 적어 두었습니다. 절차와 기록을 정리한 책이지, 돈을 벌어 준다고 약속하는 책이 아닙니다.</p>
+      </div>
+
+      <div class="qa">
+        <h3><span class="q">Q.</span>AI를 처음 쓰는 사람도 읽을 수 있나요?</h3>
+        <p>코딩이나 개발 지식은 필요하지 않습니다. 다만 책마다 “이런 분께 맞습니다 / 맞지 않습니다”를 적어 두었으니, 상품 페이지에서 먼저 확인하시면 됩니다.</p>
+      </div>
+    </section>
+
+    <section id="elsewhere" aria-labelledby="elsewhere-h">
+      <h2 id="elsewhere-h">다른 판매처<span class="sub">같은 책이 다른 곳에도 있습니다. 가격·구성은 판매처마다 다를 수 있습니다.</span></h2>
+      <ul class="plain">
+        <li>
+          <strong>크몽</strong> — 《AI 3개를 서로 감시시키면 생기는 일》 전자책:
+          <a href="https://kmong.com/gig/874955" rel="noopener">kmong.com/gig/874955</a><br>
+          <span class="muted">크몽 전문가 페이지(이루자CNC): <a href="https://kmong.com/@%EC%9D%B4%EB%A3%A8%EC%9E%90CNC" rel="noopener">kmong.com/@이루자CNC</a></span>
+        </li>
+        <li>
+          <strong>교보문고 eBook</strong> — 《카톡처럼 말 걸면 다 해주는 AI 비서, 피클 100% 써먹기》(유페이퍼 출간, 알비서 지음, 38쪽, 정가 6,900원):
+          <a href="https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000013940802" rel="noopener">교보eBook 상품 페이지</a><br>
+          <span class="muted">UCI 1112602097987581 · 출간 2026년 12월 15일</span>
+        </li>
+      </ul>
+      <p class="muted">이 페이지의 가격과 구성은 위 네이버 스마트스토어 기준입니다. 다른 판매처의 가격은 그곳 상품 페이지에서 확인해 주세요.</p>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-h">
+      <h2 id="contact-h">문의<span class="sub">무엇을 사기 전에 물어보셔도 됩니다</span></h2>
+      <p>구매·발송·환불 문의는 네이버 스토어 톡톡이 가장 빠릅니다. 그 밖의 문의는 아래 메일로 보내 주세요.</p>
+      <p><a class="mailbox" href="mailto:scan158140@gmail.com">scan158140@gmail.com</a></p>
+      <p class="muted">영업일 기준으로 확인합니다. 전화 문의는 받지 않습니다.</p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p class="who"><strong>샵몰올</strong> · 대표 김충식 · 사업자등록번호 208-16-70606 · 개인사업자(간이과세자)</p>
+    <p>이 페이지는 저자가 직접 만든 안내 페이지입니다. 결제와 배송(파일 발송)은 네이버 스마트스토어에서 이루어집니다.</p>
+    <p>사업자등록번호·가격·판매 여부 확인일: 2026년 12월 18일</p>
+    <p>ⓒ 2026 샵몰올(김충식). 이 사이트의 글과 책 내용을 허락 없이 복제·배포할 수 없습니다.</p>
+    <p><a href="llms.txt">AI용 사이트 요약(llms.txt)</a> · <a href="sitemap.xml">사이트맵</a></p>
+  </footer>
+
+</div>
+
+<!-- 구조화 데이터: 검색엔진과 AI가 읽는 부분. 가격·상품번호는 2026-12-18 스마트스토어 확인값. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "/#organization",
+      "name": "샵몰올",
+      "alternateName": "Shop Mol Ol",
+      "description": "AI 활용·자동화·전자책 판매를 다룬 PDF 전자책을 만들고 파는 개인사업자. 대표 김충식(필명 알비서).",
+      "email": "scan158140@gmail.com",
+      "founder": {
+        "@type": "Person",
+        "name": "김충식",
+        "alternateName": "알비서",
+        "jobTitle": "금형·가공 엔지니어, 전자책 저자"
+      },
+      "identifier": {
+        "@type": "PropertyValue",
+        "name": "사업자등록번호",
+        "value": "208-16-70606"
+      },
+      "foundingDate": "2026-10-20",
+      "sameAs": ["https://smartstore.naver.com/shopmallall"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "/#website",
+      "name": "샵몰올 책방",
+      "alternateName": "샵몰올 책방 — 50대 AI 활용 전자책",
+      "url": "__SITE_URL__/",
+      "inLanguage": "ko",
+      "publisher": { "@id": "/#organization" },
+      "about": {
+        "@type": "Thing",
+        "name": "50대를 위한 AI 활용·자동화·전자책 판매 PDF 전자책"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "/#breadcrumb",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "샵몰올 책방", "item": "__SITE_URL__/" },
+        { "@type": "ListItem", "position": 2, "name": "파는 책", "item": "__SITE_URL__/#books" }
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "/#book-pickle-guide",
+      "name": "피클 AI 사용법 — AI 비서 활용 가이드",
+      "author": { "@type": "Person", "name": "김충식", "alternateName": "알비서" },
+      "publisher": { "@id": "/#organization" },
+      "bookFormat": "https://schema.org/EBook",
+      "numberOfPages": 46,
+      "inLanguage": "ko",
+      "description": "40~60대가 AI 비서 앱을 처음 켜고 말로 일을 시키고, 시킨 일이 진짜 됐는지 확인하는 데까지를 화면 순서대로 담은 PDF 전자책. 복사용 요청문 67개, 예약 작업 7가지, 사용량 한도 관리 수록. A4 46쪽.",
+      "url": "https://smartstore.naver.com/shopmallall/products/13904362050",
+      "offers": {
+        "@type": "Offer",
+        "price": "9900",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock",
+        "url": "https://smartstore.naver.com/shopmallall/products/13904362050",
+        "seller": { "@id": "/#organization" }
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "/#book-three-ais",
+      "name": "AI 3개를 서로 감시시키면 생기는 일",
+      "author": { "@type": "Person", "name": "김충식", "alternateName": "알비서" },
+      "publisher": { "@id": "/#organization" },
+      "bookFormat": "https://schema.org/EBook",
+      "numberOfPages": 43,
+      "inLanguage": "ko",
+      "description": "AI 세 개를 역할로 나눠 서로 검증시키고, 돈·사람·원본에 닿는 일은 사람이 승인하는 절차를 담은 PDF 전자책. 판별 질문 3개, 승인 요청 5항목, 10분 보류 규칙, 복붙 프롬프트 18개 수록. A4 43쪽.",
+      "url": "https://smartstore.naver.com/shopmallall/products/13893807253",
+      "offers": {
+        "@type": "Offer",
+        "price": "9900",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock",
+        "url": "https://smartstore.naver.com/shopmallall/products/13893807253",
+        "seller": { "@id": "/#organization" }
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "/#book-ai-50s",
+      "name": "50대 AI 부려먹기",
+      "author": { "@type": "Person", "name": "김충식", "alternateName": "알비서" },
+      "publisher": { "@id": "/#organization" },
+      "bookFormat": "https://schema.org/EBook",
+      "numberOfPages": 39,
+      "inLanguage": "ko",
+      "description": "AI 구독료를 줄이고, AI에게 넘길 일과 내가 할 일을 나누는 배분표와 지시문 12개를 담은 PDF 전자책. 39쪽.",
+      "url": "https://smartstore.naver.com/shopmallall/products/13904172425",
+      "offers": {
+        "@type": "Offer",
+        "price": "10000",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock",
+        "url": "https://smartstore.naver.com/shopmallall/products/13904172425",
+        "seller": { "@id": "/#organization" }
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "/#book-ebook-sidejob",
+      "name": "AI 부업 — AI 비서로 전자책 만들어 파는 법",
+      "author": { "@type": "Person", "name": "김충식", "alternateName": "알비서" },
+      "publisher": { "@id": "/#organization" },
+      "bookFormat": "https://schema.org/EBook",
+      "numberOfPages": 55,
+      "inLanguage": "ko",
+      "description": "하루 1시간씩, 기획부터 첫 정산까지 8단계로 전자책을 만들고 파는 순서를 담은 PDF 전자책. 55쪽.",
+      "url": "https://smartstore.naver.com/shopmallall/products/13913999828",
+      "offers": {
+        "@type": "Offer",
+        "price": "9900",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock",
+        "url": "https://smartstore.naver.com/shopmallall/products/13913999828",
+        "seller": { "@id": "/#organization" }
+      }
+    },
+    {
+      "@type": "Book",
+      "@id": "/#book-three-ais-en",
+      "name": "When 3 AIs Watch Each Other",
+      "author": { "@type": "Person", "name": "김충식", "alternateName": "알비서" },
+      "publisher": { "@id": "/#organization" },
+      "bookFormat": "https://schema.org/EBook",
+      "inLanguage": "en",
+      "description": "English edition of 《AI 3개를 서로 감시시키면 생기는 일》 — how to run three AIs as mutual reviewers with a human approval gate. PDF.",
+      "url": "https://smartstore.naver.com/shopmallall/products/13917605350",
+      "offers": {
+        "@type": "Offer",
+        "price": "9900",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock",
+        "url": "https://smartstore.naver.com/shopmallall/products/13917605350",
+        "seller": { "@id": "/#organization" }
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "/#set-2",
+      "name": "피클 AI 사용법 · AI 3개 감시 2권 세트 (89쪽)",
+      "description": "《피클 AI 사용법》(46쪽) + 《AI 3개를 서로 감시시키면 생기는 일》(43쪽) PDF 2권 묶음. 낱권 합계 19,800원보다 2,900원 저렴.",
+      "brand": { "@id": "/#organization" },
+      "url": "https://smartstore.naver.com/shopmallall/products/13906084986",
+      "offers": {
+        "@type": "Offer",
+        "price": "16900",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock",
+        "url": "https://smartstore.naver.com/shopmallall/products/13906084986",
+        "seller": { "@id": "/#organization" }
+      }
+    },
+    {
+      "@type": "Product",
+      "@id": "/#set-3",
+      "name": "피클 AI 사용법 · AI 3개 감시 · 50대 AI 부려먹기 3권 세트 (128쪽)",
+      "description": "《피클 AI 사용법》(46쪽) + 《AI 3개를 서로 감시시키면 생기는 일》(43쪽) + 《50대 AI 부려먹기》(39쪽) PDF 3권 묶음. 낱권 합계 29,800원보다 4,900원 저렴.",
+      "brand": { "@id": "/#organization" },
+      "url": "https://smartstore.naver.com/shopmallall/products/13906092097",
+      "offers": {
+        "@type": "Offer",
+        "price": "24900",
+        "priceCurrency": "KRW",
+        "availability": "https://schema.org/InStock",
+        "url": "https://smartstore.naver.com/shopmallall/products/13906092097",
+        "seller": { "@id": "/#organization" }
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "어떤 형식으로 오나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PDF 파일 1개입니다. 수정은 할 수 없고, 스마트폰·태블릿·PC에서 열립니다. 페이지 수는 책마다 39쪽에서 55쪽 사이입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "어떻게 받나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "네이버 스마트스토어에서 결제한 뒤 스토어 톡톡으로 받으실 이메일 주소를 보내 주시면, 영업일 기준 24시간 이내에 PDF를 보내 드립니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "종이책인가요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "아닙니다. 전자책 PDF만 판매하며 택배로 오지 않습니다. 배송비도 없습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "묶음에는 무엇이 들어 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2권 세트(89쪽·16,900원)는 《피클 AI 사용법》 46쪽과 《AI 3개를 서로 감시시키면 생기는 일》 43쪽입니다. 3권 세트(128쪽·24,900원)는 여기에 《50대 AI 부려먹기》 39쪽을 더한 것입니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "환불이 되나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "디지털콘텐츠라 파일 제공이 시작되면 「전자상거래 등에서의 소비자보호에 관한 법률」 제17조 제2항 제5호에 따라 청약철회가 제한됩니다. 다만 파일을 받지 못했거나 표시·광고와 실제 내용이 다르면 제공일부터 3개월 이내(안 날부터 30일 이내)에 청약철회를 요청할 수 있습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "수익을 보장하나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "보장하지 않습니다. 책마다 “수익을 보장하지 않습니다”라고 적어 두었습니다. 절차와 기록을 정리한 책이며 수익을 약속하지 않습니다."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "AI를 처음 쓰는 사람도 읽을 수 있나요?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "코딩이나 개발 지식은 필요하지 않습니다. 책마다 “이런 분께 맞습니다 / 맞지 않습니다”를 적어 두었으니 상품 페이지에서 먼저 확인하시면 됩니다."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
